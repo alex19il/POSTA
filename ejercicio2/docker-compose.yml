@@ -1,0 +1,8 @@
+version: '3.8'
+
+services:
+  web:
+    image: alexil-php-ej1
+    # El truco: mapeamos un rango de 20 puertos del anfitrión al puerto 80 de los contenedores
+    ports:
+      - "8080-8099:80"
